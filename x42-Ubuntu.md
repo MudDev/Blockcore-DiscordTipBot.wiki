@@ -8,5 +8,6 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
 
 2. Create the wallet (And back it up) on your desktop
    * Open xCore, and create your wallet.
-   * ![image](https://user-images.githubusercontent.com/44410798/94372494-56330280-00bb-11eb-9311-03d11a26b380.png)
    * **IMPORTANT: Write down your seed words and your recovery passphrase in more than one place, so that you can recover it later.**
+   * ![image](https://user-images.githubusercontent.com/44410798/94372494-56330280-00bb-11eb-9311-03d11a26b380.png)
+   
