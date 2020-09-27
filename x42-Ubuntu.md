@@ -2,8 +2,7 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
 
 1. Install the x42 wallet on your Desktop and on your Ubuntu installation.
    * Get latest xCore For your Desktop: ([Windows](https://github.com/x42protocol/xCore/releases/download/v5.0.0-b21/xCore-v5.0.0-b21-win.exe))([Linux](https://github.com/x42protocol/xCore/releases/download/v5.0.0-b21/xCore-v5.0.0-b21-linux-amd64.deb))([Mac](https://github.com/x42protocol/xCore/releases/download/v5.0.0-b21/xCore-v5.0.0-b21-mac.dmg))
-
-  * Get latest xCore for your ubuntu by running the following command:
+   * Get latest xCore for your ubuntu by running the following command:
 `wget https://github.com/x42protocol/xCore/releases/download/v5.0.0-b21/xCore-v5.0.0-b21-linux-amd64.deb`
 
 2. Create the wallet (And back it up) on your desktop
