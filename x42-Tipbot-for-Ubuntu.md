@@ -25,6 +25,9 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
 
 4. Install MSSQL Database
    * [Download and install MSSQL](https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-ubuntu?view=sql-server-ver15)
+   * You need SQL Server **AND** SQL Server command-line tools (Guide to setup both in link above)
+     * The command line tools failed for Ubuntu 20, because you need to instead run `curl https://packages.microsoft.com/config/ubuntu/20.04/prod.list | sudo tee /etc/apt/sources.list.d/msprod.list`
+     * Run: `sudo apt-get update`
 
 ***
 
