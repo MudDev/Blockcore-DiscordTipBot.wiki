@@ -8,17 +8,23 @@ https://discord.com/api/oauth2/authorize?client_id=755172394548854824&permission
 # Not as easy way:
 _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on other distros._
 
-1. Install the x42 wallet on your Desktop and on your Ubuntu installation.
+1. Install the x42 wallet on your Desktop.
    * Get latest xCore For your Desktop: ([Windows](https://github.com/x42protocol/xCore/releases/download/v5.0.0-b21/xCore-v5.0.0-b21-win.exe))([Linux](https://github.com/x42protocol/xCore/releases/download/v5.0.0-b21/xCore-v5.0.0-b21-linux-amd64.deb))([Mac](https://github.com/x42protocol/xCore/releases/download/v5.0.0-b21/xCore-v5.0.0-b21-mac.dmg))
-   * Get latest xCore for your ubuntu by running the following command:
-`wget https://github.com/x42protocol/xCore/releases/download/v5.0.0-b21/xCore-v5.0.0-b21-linux-amd64.deb`
 
 2. Create the wallet (And back it up) on your desktop
    * Open xCore, and create your wallet.
    * **IMPORTANT: Write down your seed words and your recovery passphrase in more than one place, so that you can recover it later.**
-   * ![image](https://user-images.githubusercontent.com/44410798/94372494-56330280-00bb-11eb-9311-03d11a26b380.png)
+   * ![image](https://user-images.githubusercontent.com/44410798/94377360-1a5d6480-00de-11eb-949b-53180f895359.png)
    
+3. Install the x42 wallet/node on your Ubuntu installation
+   * Get latest xCore for your ubuntu by running the following command: `wget https://github.com/x42protocol/xCore/releases/download/v5.0.0-b21/xCore-v5.0.0-b21-linux-amd64.deb`
+   * Then this command: sudo dpkg -i xCore-v5.0.0-b21-linux-amd64.deb
+     * If you get an error **dpkg: dependency problems prevent configuration of xcore** the run: `sudo apt-get install -f`
+   * Run the node in either a [screen session](https://www.interserver.net/tips/kb/using-screen-to-attach-and-detach-console-sessions/) or write a script to run the service.
+     * To run the node, use: `sudo /opt/xCore/resources/daemon/x42.Node`
 
+4. Install MSSQL Database
+   * [Download and install MSSQL](https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-ubuntu?view=sql-server-ver15)
 
 ***
 
