@@ -29,15 +29,8 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
      * The command line tools failed for Ubuntu 20, because you need to instead run `curl https://packages.microsoft.com/config/ubuntu/20.04/prod.list | sudo tee /etc/apt/sources.list.d/msprod.list`
      * Then Run: `sudo apt-get update` before installing command line tools.
 
-5. Create Tipbot Database
-   * run `sqlcmd -S localhost -U SA` to login to MSSQL
-     * If you get a `sqlcmd: command not found` error, you'll need to re-create the symlink. [A quick guide on how to do that here](https://sqlserveronlinuxbackup.com/sqlcmd-command-not-found-ubuntu/)
-   * Type:
-     * 1> `CREATE DATABASE x42TipBot`
-     * 2> `GO`
-
-6. Copy wallet file or restore wallet to your Ubuntu installation.
-7. Configure Staking:
+5. Copy wallet file or restore wallet to your Ubuntu installation.
+6. Configure Staking:
    * Open the config: `nano ~/.blockcore/x42/x42Main/x42.conf`
      * Add the following three lines to your config:
        * stake=1
@@ -46,15 +39,15 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
    * Stop your node if it is running, then start it again to apply the changes.
    * To run the node, run command: `/opt/xCore/resources/daemon/x42.Node`
 
-8. Setup your discord bot in the discord apps.
+7. Setup your discord bot in the discord apps.
    * Follow these steps here to guide you through the Discord Applications Portal. [Discord instructions](https://github.com/block-core/blockcore-tipbot#creating-a-discord-bot)
 
-9. Download and uncompress the tipbot.
+8. Download and uncompress the tipbot.
    * Run the command: `wget https://github.com/block-core/blockcore-tipbot/releases/download/0.0.4/Blockcore.TipBot-0.0.4-linux-x64.tar.gz`
    * Create Directory by running: `mkdir tipbot`
    * Then run: `tar -xzf Blockcore.TipBot-0.0.4-linux-x64.tar.gz -C tipbot`
 
-10. Configure the tipbot.
+9. Configure the tipbot.
    * Open the config: `nano tipbot/appsettings.json`
    * Replace with this:
 ```
