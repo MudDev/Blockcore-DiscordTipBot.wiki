@@ -32,7 +32,9 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
 5. Create Tipbot Database
    * run `sqlcmd -S localhost -U SA` to login to MSSQL
      * If you get a `sqlcmd: command not found` error, you'll need to re-create the symlink. [A quick guide on how to do that here](https://sqlserveronlinuxbackup.com/sqlcmd-command-not-found-ubuntu/)
-   * 
+   * Type:
+     * 1> `CREATE DATABASE x42TipBot`
+     * 2> `GO`
 
 ***
 
