@@ -95,7 +95,7 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
     "ApiUrl": "http://localhost:42220/", // URL of API server. Usually http://127.0.0.1:<API port>/
     "UseSegwit": false, // Enable use of Segwit addresses or legacy.
     "BotOptionalPrefix": "", // The prefix that the bot triggers to and will use as username.
-    "ConnectionString": "", // To configure the database
+    "ConnectionString": "Server=localhost;Database=x42TipBot;Integrated Security=False;User Id=SA;Password=PutYourPasswordHere;MultipleActiveResultSets=True", // To configure the database
     "WalletRecoveryPhrase": "", // Wallet recovery phrase (mnemonic).
     "WalletPassword": "", // Wallet password.
     "MinConfirmationsForDeposit": 6, // Number of confirmations before balance is available for tipping.
