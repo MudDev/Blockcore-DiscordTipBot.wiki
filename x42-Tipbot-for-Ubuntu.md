@@ -21,7 +21,7 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
    * Then this command: sudo dpkg -i xCore-v5.0.0-b21-linux-amd64.deb
      * If error **dpkg: dependency problems prevent configuration of xcore** the run: `sudo apt-get install -f`
    * Run the node in either a [screen session](https://www.interserver.net/tips/kb/using-screen-to-attach-and-detach-console-sessions/) or write a script to run the service.
-     * To run the node, use: `sudo /opt/xCore/resources/daemon/x42.Node`
+     * To run the node, use: `/opt/xCore/resources/daemon/x42.Node`
 
 4. Install MSSQL Database
    * [Download and install MSSQL](https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-ubuntu?view=sql-server-ver15)
@@ -36,6 +36,8 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
      * 1> `CREATE DATABASE x42TipBot`
      * 2> `GO`
 
+6. Configure Staking:
+   * Open the config: `nano ~/.blockcore/x42/x42Main/x42.conf`
 ***
 
 # Pros and Cons:
