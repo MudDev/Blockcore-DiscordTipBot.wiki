@@ -49,9 +49,51 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
 8. Download and uncompress the tipbot.
    * Run the command: `wget https://github.com/block-core/blockcore-tipbot/releases/download/0.0.3/Blockcore.TipBot-0.0.4-linux-x64.tar.gz`
    * Create Directory by running: `mkdir tipbot`
-   * Then run: `tar -xzf Blockcore.TipBot-0.0.3-linux-x64.tar.gz -C tipbot`
+   * Then run: `tar -xzf Blockcore.TipBot-0.0.4-linux-x64.tar.gz -C tipbot`
 
 9. Configure the tipbot.
+   * Open the config: `nano tipbot/appsettings.json`
+   * Replace with this:
+```
+{
+  "Logging": {
+    "IncludeScopes": false,
+    "LogLevel": {
+      "Default": "Information",
+      "System": "Information",
+      "Microsoft": "Information"
+    }
+  },
+  "TipBot": {
+    "Discord": {
+      "Enabled": true,
+      "Token": "TOEKN FROM DISCORD",
+      "SupportUsername": "Discord Name Here",
+      "SupportDiscriminator": "Your Unique Discord #Number here"
+    },
+    "Twitch": {
+      "Enabled": false,
+      "ClientId": "",
+      "AccessToken": "",
+      "Channels": [ "" ]
+    },
+    "Twitter": {
+      "Enabled": false
+    },
+    "Reddit": {
+      "Enabled": false
+    },
+    "Ticker": "x42",
+    "NetworkFee": "0.00000000",
+    "ApiUrl": "http://localhost:42220/",
+    "UseSegwit": false,
+    "SupportUsername": "Discord Name Here",
+    "SupportDiscriminator": "Your Unique Discord #Number here",
+    "BotOptionalPrefix": "",
+    "MinConfirmationsForDeposit": 6
+  }
+}
+```
 
 ***
 
