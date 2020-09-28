@@ -46,8 +46,13 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
    * Stop your node if it is running, then start it again to apply the changes.
    * To run the node, run command: `/opt/xCore/resources/daemon/x42.Node`
 
-8. Run your bot:
-   * 
+8. Download and uncompress the tipbot.
+   * Run the command: `wget https://github.com/block-core/blockcore-tipbot/releases/download/0.0.3/Blockcore.TipBot-0.0.4-linux-x64.tar.gz`
+   * Create Directory by running: `mkdir tipbot`
+   * Then run: `tar -xzf Blockcore.TipBot-0.0.3-linux-x64.tar.gz -C tipbot`
+
+9. Configure the tipbot.
+
 ***
 
 # Pros and Cons:
