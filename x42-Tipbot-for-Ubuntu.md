@@ -50,7 +50,7 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
    * Follow these steps here to guide you through the Discord Applications Portal. [Discord instructions](https://github.com/block-core/blockcore-tipbot#creating-a-discord-bot)
 
 9. Download and uncompress the tipbot.
-   * Run the command: `wget https://github.com/block-core/blockcore-tipbot/releases/download/0.0.3/Blockcore.TipBot-0.0.4-linux-x64.tar.gz`
+   * Run the command: `wget https://github.com/block-core/blockcore-tipbot/releases/download/0.0.4/Blockcore.TipBot-0.0.4-linux-x64.tar.gz`
    * Create Directory by running: `mkdir tipbot`
    * Then run: `tar -xzf Blockcore.TipBot-0.0.4-linux-x64.tar.gz -C tipbot`
 
