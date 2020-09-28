@@ -89,8 +89,9 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
     "UseSegwit": false, // Enable use of Segwit addresses or legacy.
     "BotOptionalPrefix": "", // The prefix that the bot triggers to and will use as username.
     "ConnectionString": "Server=localhost;Database=x42TipBot;Integrated Security=False;User Id=SA;Password=PutYourPasswordHere;MultipleActiveResultSets=True", // To configure the database
-    "WalletRecoveryPhrase": "", // Wallet recovery phrase (mnemonic).
+    "WalletName": "tipJar",
     "WalletPassword": "", // Wallet password.
+    "WalletRecoveryPhrase": "", // OPTIONAL: Wallet recovery phrase (mnemonic).
     "MinConfirmationsForDeposit": 6, // Number of confirmations before balance is available for tipping.
     "PregeneratedAddressesCount": 8000,
     "MinWithdrawAmount": "0.1m",
