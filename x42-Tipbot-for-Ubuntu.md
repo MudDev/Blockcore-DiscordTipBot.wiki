@@ -36,16 +36,18 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
      * 1> `CREATE DATABASE x42TipBot`
      * 2> `GO`
 
-6. Configure Staking:
+6. Copy wallet file or restore wallet to your Ubuntu installation.
+7. Configure Staking:
    * Open the config: `nano ~/.blockcore/x42/x42Main/x42.conf`
      * Add the following three lines to your config:
        * stake=1
        * walletname=yourWalletName
        * walletpassword=xxxxx
    * Stop your node if it is running, then start it again to apply the changes.
+   * To run the node, run command: `/opt/xCore/resources/daemon/x42.Node`
 
-6. Run your bot:
-
+8. Run your bot:
+   * 
 ***
 
 # Pros and Cons:
