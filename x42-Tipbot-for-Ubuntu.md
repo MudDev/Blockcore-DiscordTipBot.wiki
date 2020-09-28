@@ -106,6 +106,11 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
 }
 ```
 
+10. Run the tipbot.
+   * **IMPORTANT**: Verify you are in the tibot directory before running the tipbot: `cd ./tipbot/`
+   * Then run: `./Blockcore.TipBot --chain=X42`
+![image](https://user-images.githubusercontent.com/44410798/94464137-4aa71080-017b-11eb-80f9-74ef450567fe.png)
+
 ***
 
 # Pros and Cons:
