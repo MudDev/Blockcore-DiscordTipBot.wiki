@@ -59,7 +59,7 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
    * Replace with this:
 ```
 {
-  "Logging": {
+"Logging": {
     "IncludeScopes": false,
     "LogLevel": {
       "Default": "Information",
@@ -70,15 +70,18 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
   "TipBot": {
     "Discord": {
       "Enabled": true,
-      "Token": "TOEKN FROM DISCORD",
-      "SupportUsername": "Discord Name Here",
-      "SupportDiscriminator": "Your Unique Discord #Number here"
+      "Token": "", // The applications token given to you from Discord: https://discord.com/developers/applications
+      "SupportUsername": "", // Discord Username
+      "SupportDiscriminator": "", // Discord Unique Number
+      "SupportUserId": 0 // Discord Unique Identifier, can be used instead of Username/Discriminator combination.
     },
     "Twitch": {
       "Enabled": false,
-      "ClientId": "",
-      "AccessToken": "",
-      "Channels": [ "" ]
+      "ClientId": "", // Client ID for the Twitch API.
+      "AccessToken": "", // Access Token for the Twitch API.
+      "Username": "", // Username of the Twitch Bot (regular Twitch user account).
+      "OAuth": "", // OAuth as alternative to password.
+      "Channels": [ "" ] // List of Twitch channels to host the bot.
     },
     "Twitter": {
       "Enabled": false
@@ -86,14 +89,25 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
     "Reddit": {
       "Enabled": false
     },
-    "Ticker": "x42",
-    "NetworkFee": "0.00000000",
-    "ApiUrl": "http://localhost:42220/",
-    "UseSegwit": false,
-    "SupportUsername": "Discord Name Here",
-    "SupportDiscriminator": "Your Unique Discord #Number here",
-    "BotOptionalPrefix": "",
-    "MinConfirmationsForDeposit": 6
+    "TipsEnabled": false, // If you want to disable tips, set this to false. It is true by default.
+    "Ticker": "x42", // The coin/token ticker for the current chain of the TipBot.
+    "NetworkFee": "0.00000000", // The network fee for withdraws
+    "ApiUrl": "http://localhost:42220/", // URL of API server. Usually http://127.0.0.1:<API port>/
+    "UseSegwit": false, // Enable use of Segwit addresses or legacy.
+    "BotOptionalPrefix": "", // The prefix that the bot triggers to and will use as username.
+    "ConnectionString": "", // To configure the database
+    "WalletRecoveryPhrase": "", // Wallet recovery phrase (mnemonic).
+    "WalletPassword": "", // Wallet password.
+    "MinConfirmationsForDeposit": 6, // Number of confirmations before balance is available for tipping.
+    "PregeneratedAddressesCount": 8000,
+    "MinWithdrawAmount": "0.1m",
+    "MinQuizAmount": "0.1m",
+    "MinMakeItRainTipAmount": "0.1m",
+    "MinTipAmount": "0.001m",
+    "MaxChartUsersCount": 3,
+    "MaxDaysChartCount": 30,
+    "EnableMigrations": true, // Specifies if bit should attempt to update the database on startup.
+    "SelfDestructedMessagesDelaySeconds": 20 // Default time in which self destructed messages are deleted.
   }
 }
 ```
