@@ -52,7 +52,7 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
    * Replace with this:
 ```
 {
-"Logging": {
+  "Logging": {
     "IncludeScopes": false,
     "LogLevel": {
       "Default": "Information",
